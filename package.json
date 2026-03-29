@@ -13,17 +13,17 @@
     "@okta/okta-auth-js": "^2.6.0",
     "connect-history-api-fallback": "^1.6.0",
     "core-js": "^2.6.5",
-    "express": "^4.17.1",
-    "vue": "^2.6.10",
+    "express": "^4.22.1",
+    "vue": "^3.0.0",
     "vue-router": "^3.0.3"
   },
   "devDependencies": {
-    "@vue/cli-plugin-babel": "^3.9.0",
-    "@vue/cli-plugin-eslint": "^3.9.0",
-    "@vue/cli-service": "^3.9.0",
+    "@vue/cli-plugin-babel": "^5.0.9",
+    "@vue/cli-plugin-eslint": "^5.0.9",
+    "@vue/cli-service": "^5.0.9",
     "babel-eslint": "^10.0.1",
-    "eslint": "^5.16.0",
-    "eslint-plugin-vue": "^5.0.0",
-    "vue-template-compiler": "^2.6.10"
+    "eslint": "^10.0.2",
+    "eslint-plugin-vue": "^10.8.0",
+    "vue-template-compiler": "^2.7.16"
   }
 }
